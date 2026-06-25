@@ -1,5 +1,5 @@
 # archeology_traceology_WOLF
-Pipeline for the WOLF project : automatic segmentation of used, non used and uncertain areas of the sample. Generation of the topology files (.x3p) using .tiff and .sur files.
+Pipeline for the WOLF project : automatic segmentation of used, non used and uncertain areas of the sample. Generation of the topology files (.x3p) using .tiff and .sur files. Open-source, academic research project. It has not been used for commercial purposes.
 
 
 # creation_masques_sur_to_x3p — README
@@ -116,8 +116,9 @@ Ces constantes sont définies en tête de script et peuvent être ajustées manu
 | `LBP_N_POINTS`     | `24`              | Nombre de points voisins pour le LBP |
 | `LBP_WEIGHT`       | `0.5`             | Poids du score LBP dans la rugosité combinée |
 | `GRAD_WEIGHT`      | `0.5`             | Poids du score gradient dans la rugosité combinée |
-| `UNCERTAIN_MARGIN` | `0.03`            | Marge autour du seuil définissant la zone incertaine |
-| `MIN_COHENS_D`     | `0.5`             | d de Cohen minimal pour valider la bimodalité |
+| `Q_SWEEP_MIN`     | `0.10`             | Percentile de départ pour le balayage |
+| `Q_SWEEP_MAX`     | `0.80`             | Percentile de fin pour le balayage |
+| `N_SWEEP`     | `300`             | Nombre de pas dans le balayga |
 
 ---
 
